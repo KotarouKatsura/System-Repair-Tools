@@ -15,6 +15,8 @@ This registry script adds useful system repair tools to your Windows right-click
 1. Download the `Advanced_System_Repair_Toolkit.reg` file.
 2. Double-click the file to import it into your registry.
 3. Right-click the desktop and find the new "Advanced System Repair Toolkit" option in the context menu.
+   ![{76C298EF-4113-4BFA-9ABD-EA3B10886319}](https://github.com/user-attachments/assets/f6c4a594-caa4-42b7-b1b1-7535af5b8314)
+
 
 ## How to Remove:
 If you want to remove the "Advanced System Repair Toolkit" from your right-click menu:
